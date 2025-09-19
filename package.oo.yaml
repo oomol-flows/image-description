@@ -11,3 +11,5 @@ name: image-description
 icon: ":twemoji:fireworks:"
 repository: https://github.com/oomol-flows/image-description.git
 releaseNotes: init
+displayName: "%image-description%"
+description: "%generates-detailed-descriptions %"
