@@ -1,0 +1,36 @@
+ui:
+  default_width: 450
+inputs_def:
+  - handle: image_path
+    description: "Path to the image file to be analyzed and described"
+    json_schema:
+      type: string
+      ui:widget: file
+    nullable: false
+  - handle: vl_model
+    description: "Vision-language model configuration for image analysis"
+    json_schema:
+      ui:options:
+        title: Model
+      ui:widget: llm::model
+    value:
+      model: qwen2.5-vl-7b-instruct
+      temperature: 0.5
+      top_p: 1
+      max_tokens: 8192
+    nullable: false
+outputs_def:
+  - handle: output
+    description: "Generated detailed description of the image content"
+    json_schema:
+      type: string
+executor:
+  name: python
+  options:
+    entry: __init__.py
+    spawn: false
+title: "Image Description Generator"
+icon: ":twemoji:cityscape:"
+description: "This block analyzes images using vision-language models to
+  generate detailed descriptions of their content, including objects, people,
+  scenes, colors, and composition."

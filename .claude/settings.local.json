@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(poetry add:*)",
+      "mcp__oomol__runFlow",
+      "mcp__oomol__getTaskResult"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
